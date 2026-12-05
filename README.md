@@ -22,7 +22,8 @@ EdmundWong98 的个人 Loon / LoonLite 代理规则仓库。
 | 分类 | 覆盖平台 | Raw 订阅 |
 | --- | --- | --- |
 | 海外流媒体 | YouTube、Twitch、Netflix、HBO / Max | [OverseasStreaming.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasStreaming.list) |
-| 海外 AI | ChatGPT / Sora、Claude、GitHub / Microsoft Copilot、Gemini / Google AI，以及已有 Grok、Meta AI 域名 | [OverseasAI.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasAI.list) |
+| Gemini | Gemini、Google AI Studio、NotebookLM 等 Google AI 服务 | [Gemini.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Gemini.list) |
+| 海外 AI | ChatGPT / Sora、Claude、GitHub / Microsoft Copilot，以及已有 Grok、Meta AI 域名 | [OverseasAI.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasAI.list) |
 | 海外通讯软件 | WhatsApp、LINE、Messenger、Signal、Discord、Viber | [OverseasMessaging.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasMessaging.list) |
 | 海外社交软件 | Facebook、Instagram / Threads、Twitter / X、Telegram | [OverseasSocial.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasSocial.list) |
 | CN 地区直连 | 国内常用域名、微信匹配规则、CN GeoIP | [China.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/China.list) |
@@ -31,7 +32,7 @@ EdmundWong98 的个人 Loon / LoonLite 代理规则仓库。
 
 2026-11-16 新增六个平台的通讯规则。WhatsApp、Messenger 的专用域名从社交集合移入通讯集合，Telegram 继续归入社交集合。通讯域名参考 V2Fly 当前分类，LINE 的 IP 规则参考 blackmatrix7 Loon 分类，各平台文件头记录来源版本。LINE 集合覆盖聊天相关域名与 IP，购物、游戏、电视等独立域名由各自业务分类维护。
 
-分类导入条目见 [categories.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/categories.list)。海外各类可分别绑定到流媒体、AI、通讯、社交策略组，CN 集合绑定 `DIRECT`。采用 AI、流媒体、通讯、社交、CN 的顺序，Google 等综合代理规则按需插在 CN 之前。
+分类导入条目见 [categories.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/categories.list)。海外各类可分别绑定到 Gemini、海外 AI、流媒体、通讯、社交策略组，CN 集合绑定 `DIRECT`。采用 Gemini、海外 AI、流媒体、通讯、社交、CN 的顺序，Google 等综合代理规则按需插在 CN 之前。
 
 通讯集合需排在社交集合及 Facebook 单平台规则之前，使 WhatsApp、Messenger 的域名优先命中。社交集合继承 Facebook 的共享 IP 和 ASN 规则，仅可见 IP 的 Meta 请求仍可能命中社交兜底。通话的 UDP 转发依赖节点与客户端支持。
 

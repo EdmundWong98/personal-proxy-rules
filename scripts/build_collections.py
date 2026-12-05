@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW_ROOT = 'https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/'
 MESSAGING_PLATFORMS = ['WhatsApp', 'Line', 'Messenger', 'Signal', 'Discord', 'Viber']
 COLLECTIONS = [
-    ('OverseasAI', '海外 AI', ['ChatGPT', 'Claude', 'Copilot', 'Gemini']),
+    ('OverseasAI', '海外 AI', ['ChatGPT', 'Claude', 'Copilot']),
     ('OverseasStreaming', '海外流媒体', ['YouTube', 'Twitch', 'Netflix', 'HBO']),
     ('OverseasMessaging', '海外通讯软件', MESSAGING_PLATFORMS),
     ('OverseasSocial', '海外社交软件', ['Instagram', 'Twitter', 'Telegram', 'Facebook']),
@@ -85,9 +85,11 @@ def main():
     ]
     cn_sources = ['direct/' + member + '.list' for member in cn_members]
     outputs[ROOT / 'direct' / 'China.list'] = format_collection('CN 地区整合', cn_entries, cn_sources)
+    categories = [('Gemini', 'Gemini / Google AI')]
+    categories.extend((name, title) for name, title, _ in COLLECTIONS)
     outputs[ROOT / 'categories.list'] = '\n'.join(
         RAW_ROOT + 'proxy/' + name + '.list,policy=PROXY,tag=' + name + ',desc=' + title
-        for name, title, _ in COLLECTIONS
+        for name, title in categories
     ) + '\n' + RAW_ROOT + 'direct/China.list,policy=DIRECT,tag=CN,desc=CN地区整合\n'
     for path, content in outputs.items():
         path.write_text(content, encoding='utf-8')

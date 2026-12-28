@@ -96,10 +96,13 @@ def main():
     outputs[ROOT / 'direct' / 'China.list'] = format_collection('CN 地区整合', cn_entries, cn_sources)
     categories = [('Gemini', 'Gemini / Google AI')]
     categories.extend((name, title) for name, title, _ in COLLECTIONS)
-    outputs[ROOT / 'categories.list'] = '\n'.join(
+    index = [
         RAW_ROOT + 'proxy/' + name + '.list,policy=PROXY,tag=' + name + ',desc=' + title
         for name, title in categories
-    ) + '\n' + RAW_ROOT + 'direct/China.list,policy=DIRECT,tag=CN,desc=CN地区整合\n'
+    ]
+    index.append(RAW_ROOT + 'direct/Microsoft.list,policy=DIRECT,tag=Microsoft,desc=微软及 Xbox')
+    index.append(RAW_ROOT + 'direct/China.list,policy=DIRECT,tag=CN,desc=CN地区整合')
+    outputs[ROOT / 'categories.list'] = '\n'.join(index) + '\n'
     for path, content in outputs.items():
         path.write_text(content, encoding='utf-8')
         print(path.relative_to(ROOT))

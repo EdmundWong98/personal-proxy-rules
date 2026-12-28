@@ -1,6 +1,12 @@
 # 规则检查记录
 
-## 2026-12-28 更新
+## 2026-12-28 微软及 Xbox 直连
+
+以 `acddce0` 为基线，在两份索引中加入 `direct/Microsoft.list`，包含 19 条精确域名和 183 条域名后缀。参考 V2Fly 和 blackmatrix7 的微软及 Xbox 分类，版本见文件头。Azure 存储和 Akamai 等共享服务只收录指定主机，避免整段匹配其他租户。
+
+从 Copilot 及海外 AI 集合移出 `www.bing.com`、`location.microsoft.com`、`services.bingapis.com`，由微软列表中的后缀覆盖。两份索引均通过 38 个直连和 10 个代理域名的首次命中测试，另检查 10 个不应由微软列表匹配的域名。集合重复生成一致。未实测 Rewards 地区、Copilot 登录或 Xbox 联机。
+
+## 2026-12-28 AI 与流媒体更新
 
 基线为 `99a7a9a`。保留 Gemini 独立订阅和现有分类顺序，直连、通讯、广告规则未改动。
 

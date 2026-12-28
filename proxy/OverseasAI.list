@@ -6,11 +6,11 @@
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Copilot.list
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Twitter.list
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Facebook.list
-# DOMAIN: 57
+# DOMAIN: 54
 # DOMAIN-SUFFIX: 57
 # IP-CIDR: 861
 # IP-CIDR6: 1
-# TOTAL: 976
+# TOTAL: 973
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,openaiapi-site.azureedge.net
@@ -943,7 +943,6 @@ DOMAIN,api.githubcopilot.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot.microsoft.com
 DOMAIN,sydney.bing.com
-DOMAIN,www.bing.com
 DOMAIN-SUFFIX,githubcopilot.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,production-copilot-host-westus.webpubsub.azure.com
@@ -963,8 +962,6 @@ DOMAIN,collector.github.com
 DOMAIN,default.exp-tas.com
 DOMAIN,origin-tracker.githubusercontent.com
 DOMAIN,copilot-reports.github.com
-DOMAIN,location.microsoft.com
-DOMAIN,services.bingapis.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com

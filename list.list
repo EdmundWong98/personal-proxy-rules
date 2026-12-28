@@ -18,6 +18,7 @@ https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/T
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Telegram.list,policy=PROXY,tag=Telegram
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Facebook.list,policy=PROXY,tag=Facebook
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Google.list,policy=PROXY,tag=Google
+https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/Microsoft.list,policy=DIRECT,tag=Microsoft,desc=微软及 Xbox
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/WeChat.list,policy=DIRECT,tag=WeChat,desc=微信常用域名和IP
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/ChinaDomian.list,policy=DIRECT,tag=ChinaDomian,desc=中国常用域名
 https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/ChinaCompanyIp.list,policy=DIRECT,tag=ChinaCompanyIp,desc=中国互联网公司IP

@@ -1,12 +1,13 @@
 # NAME: Twitter
 # MAINTAINER: EdmundWong98
-# REVIEWED: 2026-11-10
+# REVIEWED: 2026-12-28
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script/blob/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Loon/Twitter/Twitter.list
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/twitter
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/twitter
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/xai
 # DOMAIN-KEYWORD: 1
-# DOMAIN-SUFFIX: 27
+# DOMAIN-SUFFIX: 31
 # IP-CIDR: 6
-# TOTAL: 34
+# TOTAL: 38
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,cms-twdigitalassets.com
 DOMAIN-SUFFIX,periscope.tv
@@ -41,3 +42,7 @@ IP-CIDR,209.237.192.0/19,no-resolve
 IP-CIDR,69.195.160.0/19,no-resolve
 DOMAIN-SUFFIX,twitter.map.fastly.net
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.x.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,x.ai

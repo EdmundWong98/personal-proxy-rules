@@ -5,13 +5,14 @@
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Twitch.list
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Netflix.list
 # SOURCE: https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/HBO.list
-# DOMAIN: 31
+# DOMAIN: 32
 # DOMAIN-KEYWORD: 7
-# DOMAIN-SUFFIX: 304
+# DOMAIN-SUFFIX: 305
 # IP-CIDR: 49
 # IP-CIDR6: 88
 # USER-AGENT: 10
-# TOTAL: 489
+# TOTAL: 491
+DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ggpht.cn
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googlevideo.com
@@ -22,6 +23,7 @@ DOMAIN-SUFFIX,wide-youtube.l.google.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

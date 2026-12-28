@@ -1,13 +1,13 @@
 # NAME: Copilot
 # MAINTAINER: EdmundWong98
-# REVIEWED: 2026-11-10
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/github-copilot
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/bing
+# REVIEWED: 2026-12-28
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/github-copilot
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/bing
 # SOURCE: https://docs.github.com/en/copilot/reference/copilot-allowlist-reference
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script/blob/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Loon/Copilot/Copilot.list
-# DOMAIN: 22
+# DOMAIN: 29
 # DOMAIN-SUFFIX: 6
-# TOTAL: 28
+# TOTAL: 35
 DOMAIN,api.githubcopilot.com
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot.microsoft.com
@@ -36,3 +36,10 @@ DOMAIN,location.microsoft.com
 DOMAIN,services.bingapis.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
+DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
+DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
+DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
+DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
+DOMAIN,production-copilot-host.webpubsub.azure.com
+DOMAIN,api.mcp.github.com

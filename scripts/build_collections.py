@@ -12,13 +12,22 @@ COLLECTIONS = [
     ('OverseasSocial', '海外社交软件', ['Instagram', 'Twitter', 'Telegram', 'Facebook']),
 ]
 SOCIAL_AI_RULES = {
-    'Twitter': {'DOMAIN-SUFFIX,grok.com'},
+    'Twitter': {
+        'DOMAIN-SUFFIX,grok.com',
+        'DOMAIN-SUFFIX,grok.x.com',
+        'DOMAIN-SUFFIX,grokbot.com',
+        'DOMAIN-SUFFIX,grokipedia.com',
+        'DOMAIN-SUFFIX,x.ai',
+    },
     'Facebook': {
+        'DOMAIN-SUFFIX,ai.meta.com',
+        'DOMAIN-SUFFIX,aidemos.meta.com',
         'DOMAIN-SUFFIX,llama.com',
         'DOMAIN-SUFFIX,meta.ai',
         'DOMAIN-SUFFIX,metaaiusercontent.com',
         'DOMAIN-SUFFIX,metaaivm.com',
         'DOMAIN-SUFFIX,muse.ai',
+        'DOMAIN-SUFFIX,vibes.ai',
     },
 }
 

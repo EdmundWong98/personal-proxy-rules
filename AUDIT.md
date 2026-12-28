@@ -1,5 +1,25 @@
 # 规则检查记录
 
+## 2026-12-28 更新
+
+基线为 `99a7a9a`。保留 Gemini 独立订阅和现有分类顺序，直连、通讯、广告规则未改动。
+
+| 平台 | 更新前 | 更新后 | 变化 |
+| --- | ---: | ---: | --- |
+| ChatGPT | 442 | 902 | 语音 IPv4 从 402 条更新到 859 条，新增 463 条、移除 6 条。补充 searchgpt.com、openaifoundation.org 和 Sentry 主机，用 openaimerge.com 后缀覆盖原有 CDN 主机 |
+| Gemini | 49 | 61 | 按 Google DeepMind 清单补充 Gemma、AI Studio、Android Studio 和 Antigravity 等入口。8 个 API 域名按上游改为精确匹配，ai.google.dev 改为后缀匹配 |
+| Copilot | 28 | 35 | 增加 6 个实时 WebSocket 主机和 api.mcp.github.com，未扩大到整个 Azure Web PubSub 后缀 |
+| Twitter / Facebook | 34 / 582 | 38 / 585 | 补充 xAI 和 Meta AI 的 7 条域名规则，分类订阅中优先由海外 AI 匹配 |
+| YouTube / Google | 190 / 724 | 192 / 725 | 补充 yt3.googleusercontent.com、youtube-3rd-party.com 和 doubleclick.ne.jp |
+
+来源包括 [V2Fly 域名库](https://github.com/v2fly/domain-list-community/tree/2c22408bf551d648cad456c14499ca7a508e8952/data)、[OpenAI 网络说明](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)、[语音 IP 清单](https://openai.com/chatgpt-voice.json)（`creationTime` 为 `2026-12-11T18:32:40.905095+00:00`）和 [Copilot 网络参考](https://docs.github.com/en/copilot/reference/copilot-allowlist-reference)。
+
+[Telegram 官方前缀](https://core.telegram.org/resources/cidr.txt) 14 条、[Netflix IP](https://github.com/MetaCubeX/meta-rules-dat/blob/a8dc064e04882da27e3fd19c22c4f9498b235c66/geo/geoip/netflix.list) 122 条与现有规则一致。[Netflix 官方移动端域名](https://openconnect.netflix.com/mobiledeliverydomains.txt) 已覆盖。Claude 官方文档连接失败，保留原有 3 条 API 网段，本次未确认其时效性。
+
+静态检查覆盖 30 个规则文件、111867 条有效规则（含集合及未订阅的测试列表）、23 个单平台与直连订阅目标和 6 个分类目标。格式、CIDR 网络边界、文件内重复项、头部计数、索引路径和策略检查通过。45 个域名按两份索引分别验证首次命中，重复生成集合的内容一致。未在 Loon 客户端实测账号登录、语音和播放。
+
+## 2026-11-10 历史检查
+
 检查日期为 2026-11-10，检查基线为 `be648da`。范围覆盖 13 个代理平台列表、5 个直连列表、1 个广告列表和订阅索引。
 
 检查包括规则语法、CIDR 网络边界、重复项、索引文件路径、典型域名匹配，以及官方文档和维护中社区规则的内容差异。历史域名的停用状态需要结合服务迁移和持续观测确认。DNS 无解析、HTTP 403、首页重定向均不足以单独认定规则失效。

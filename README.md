@@ -2,7 +2,7 @@
 
 EdmundWong98 的个人 Loon / LoonLite 代理规则仓库。
 
-基于 [Loon0x00/LoonLiteRules](https://github.com/Loon0x00/LoonLiteRules) 克隆。最近一次全量静态检查和平台来源核对为 2026-11-10，详情见 [规则检查记录](AUDIT.md)。
+基于 [Loon0x00/LoonLiteRules](https://github.com/Loon0x00/LoonLiteRules) 克隆。2026-12-28 更新了 ChatGPT 语音 IP、Gemini、Copilot、Grok、Meta AI、YouTube 和 Google 规则。来源和验证范围见 [规则检查记录](AUDIT.md)。
 
 ## 规则来源
 
@@ -23,12 +23,12 @@ EdmundWong98 的个人 Loon / LoonLite 代理规则仓库。
 | --- | --- | --- |
 | 海外流媒体 | YouTube、Twitch、Netflix、HBO / Max | [OverseasStreaming.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasStreaming.list) |
 | Gemini | Gemini、Google AI Studio、NotebookLM 等 Google AI 服务 | [Gemini.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/Gemini.list) |
-| 海外 AI | ChatGPT / Sora、Claude、GitHub / Microsoft Copilot，以及已有 Grok、Meta AI 域名 | [OverseasAI.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasAI.list) |
+| 海外 AI | ChatGPT / Sora、Claude、GitHub / Microsoft Copilot、Grok / xAI、Meta AI | [OverseasAI.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasAI.list) |
 | 海外通讯软件 | WhatsApp、LINE、Messenger、Signal、Discord、Viber | [OverseasMessaging.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasMessaging.list) |
 | 海外社交软件 | Facebook、Instagram / Threads、Twitter / X、Telegram | [OverseasSocial.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/proxy/OverseasSocial.list) |
 | CN 地区直连 | 国内常用域名、微信匹配规则、CN GeoIP | [China.list](https://raw.githubusercontent.com/EdmundWong98/personal-proxy-rules/main/direct/China.list) |
 
-集合基于仓库现有平台列表合并，逐条去重。Twitter 中的 `grok.com`，以及 Facebook 中的 `llama.com`、`meta.ai`、`metaaiusercontent.com`、`metaaivm.com`、`muse.ai` 归入 AI 集合。
+集合基于仓库现有平台列表合并，逐条去重。分类订阅将 Twitter 和 Facebook 列表中的 xAI、Meta AI 专用域名归入海外 AI。海外 AI 需排在社交集合之前，避免 `grok.x.com`、`ai.meta.com` 等子域名先命中 `x.com`、`meta.com`。Gemini 继续独立订阅。
 
 2026-11-16 新增六个平台的通讯规则。WhatsApp、Messenger 的专用域名从社交集合移入通讯集合，Telegram 继续归入社交集合。通讯域名参考 V2Fly 当前分类，LINE 的 IP 规则参考 blackmatrix7 Loon 分类，各平台文件头记录来源版本。LINE 集合覆盖聊天相关域名与 IP，购物、游戏、电视等独立域名由各自业务分类维护。
 

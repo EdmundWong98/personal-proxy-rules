@@ -1,15 +1,16 @@
 # NAME: Facebook
 # MAINTAINER: EdmundWong98
-# REVIEWED: 2026-11-10
+# REVIEWED: 2026-12-28
 # SOURCE: https://github.com/blackmatrix7/ios_rule_script/blob/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Loon/Facebook/Facebook.list
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/facebook
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/meta
-# SOURCE: https://github.com/v2fly/domain-list-community/blob/2b7ae3222f79e58e323a6b1c30c6618821068963/data/threads
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/facebook
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/meta
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/threads
+# SOURCE: https://github.com/v2fly/domain-list-community/blob/2c22408bf551d648cad456c14499ca7a508e8952/data/meta-ai
 # DOMAIN-KEYWORD: 2
-# DOMAIN-SUFFIX: 556
+# DOMAIN-SUFFIX: 559
 # IP-ASN: 1
 # IP-CIDR: 23
-# TOTAL: 582
+# TOTAL: 585
 DOMAIN-SUFFIX,aboutfacebook.com
 DOMAIN-SUFFIX,accessfacebookfromschool.com
 DOMAIN-SUFFIX,accountkit.com
@@ -592,3 +593,6 @@ DOMAIN-SUFFIX,fbwat.ch
 DOMAIN-SUFFIX,tfbnw.net
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
+DOMAIN-SUFFIX,vibes.ai
